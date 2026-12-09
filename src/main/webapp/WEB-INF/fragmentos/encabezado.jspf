@@ -1,0 +1,22 @@
+<%-- Fragmento incluido con la directiva include: inicio del documento y menú de navegación.
+     La página que lo incluye define antes la variable "seccion" con <c:set>. --%>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${tituloPagina} · CryptoWallet Educativa</title>
+  <link rel="stylesheet" href="${pageContext.request.contextPath}/css/estilos.css">
+</head>
+<body>
+<header class="encabezado">
+  <a class="marca" href="${pageContext.request.contextPath}/">
+    <span class="marca-icono" aria-hidden="true">₿</span> CryptoWallet <small>Educativa</small>
+  </a>
+  <nav aria-label="Menú principal">
+    <a href="${pageContext.request.contextPath}/" class="${seccion == 'inicio' ? 'activo' : ''}">Inicio</a>
+    <a href="${pageContext.request.contextPath}/usuarios" class="${seccion == 'usuarios' ? 'activo' : ''}">Usuarios</a>
+    <a href="${pageContext.request.contextPath}/criptomonedas" class="${seccion == 'criptomonedas' ? 'activo' : ''}">Criptomonedas</a>
+  </nav>
+</header>
+<main class="contenido">

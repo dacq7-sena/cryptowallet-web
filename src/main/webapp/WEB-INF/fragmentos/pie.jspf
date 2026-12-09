@@ -1,0 +1,8 @@
+<%-- Fragmento incluido con la directiva include: pie de página y cierre del documento. --%>
+</main>
+<footer class="pie">
+  CryptoWallet Educativa · Módulo web con Servlets y JSP · SENA ADSO, ficha 3336218 ·
+  <%= java.time.Year.now() %>
+</footer>
+</body>
+</html>
